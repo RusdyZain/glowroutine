@@ -1,0 +1,111 @@
+{
+  "activities": [
+    {
+      "id": "act-1",
+      "name": "Morning Routine",
+      "time": "06:45",
+      "items": [
+        {
+          "id": "item-1",
+          "label": "Cleanser",
+          "done": true
+        },
+        {
+          "id": "item-2",
+          "label": "Sunscreen SPF 50",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "act-2",
+      "name": "Night Routine",
+      "time": "21:15",
+      "items": [
+        {
+          "id": "item-3",
+          "label": "Micellar Water",
+          "done": true
+        },
+        {
+          "id": "item-4",
+          "label": "Retinol Serum",
+          "done": false
+        },
+        {
+          "id": "item-5",
+          "label": "Moisturizer",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "act-3",
+      "name": "Workout Routine",
+      "time": "17:30",
+      "items": [
+        {
+          "id": "item-6",
+          "label": "Refresh Mist",
+          "done": false
+        },
+        {
+          "id": "item-7",
+          "label": "Reapply Sunscreen",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "act-4",
+      "name": "Mask Day",
+      "time": "20:30",
+      "items": [
+        {
+          "id": "item-8",
+          "label": "Hydrating Sheet Mask",
+          "done": true
+        },
+        {
+          "id": "item-9",
+          "label": "Barrier Cream",
+          "done": true
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Hydra Cleanser",
+      "brand": "DermaLab",
+      "category": "Cleanser",
+      "expiryDate": "2026-12-31",
+      "notes": "Use twice a day"
+    },
+    {
+      "id": "prod-2",
+      "name": "Retinol 0.3%",
+      "brand": "Aster Skin",
+      "category": "Serum",
+      "expiryDate": "2026-06-02",
+      "notes": "Night routine only"
+    },
+    {
+      "id": "prod-3",
+      "name": "Daily UV Shield SPF 50",
+      "brand": "SunMelt",
+      "category": "Sunscreen",
+      "expiryDate": "2026-08-18",
+      "notes": "Reapply every 2-3 hours"
+    },
+    {
+      "id": "prod-4",
+      "name": "Hydra Barrier Cream",
+      "brand": "Glow Well",
+      "category": "Moisturizer",
+      "expiryDate": "2027-01-12",
+      "notes": "Best for recovery night"
+    }
+  ]
+}
